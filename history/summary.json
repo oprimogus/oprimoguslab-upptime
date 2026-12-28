@@ -24,17 +24,17 @@
     "url": "https://intimai.oprimoguslab.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/intimai.oprimoguslab.xyz.ico",
     "slug": "intimai",
-    "status": "down",
-    "uptime": "95.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.94%",
-    "uptimeMonth": "94.81%",
-    "uptimeYear": "95.86%",
-    "time": 538,
-    "timeDay": 44,
-    "timeWeek": 348,
-    "timeMonth": 520,
-    "timeYear": 538,
+    "status": "up",
+    "uptime": "95.84%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "84.79%",
+    "uptimeMonth": "94.77%",
+    "uptimeYear": "95.84%",
+    "time": 539,
+    "timeDay": 309,
+    "timeWeek": 368,
+    "timeMonth": 521,
+    "timeYear": 539,
     "dailyMinutesDown": {
       "2026-11-06": 299,
       "2026-11-17": 500,
@@ -45,7 +45,7 @@
       "2026-12-23": 1001,
       "2026-12-22": 393,
       "2026-12-26": 125,
-      "2026-12-28": 0
+      "2026-12-28": 15
     }
   }
 ]
